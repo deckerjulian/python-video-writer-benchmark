@@ -1,0 +1,21 @@
+# Core dependencies
+numpy
+
+# Optional dependencies for additional formats
+# Uncomment the ones you need:
+
+# HDF5 format support
+ h5py
+
+# Zarr format support (cloud-optimized arrays)
+zarr
+
+# TIFF multipage support
+ tifffile
+
+# Video encoding (MP4)
+ imageio
+ imageio-ffmpeg
+
+# LMDB (Lightning Memory-Mapped Database)
+ lmdb
