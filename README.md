@@ -1,4 +1,4 @@
-# py-fast-write
+# python-video-writer-benchmark
 
 A comprehensive benchmarking tool for evaluating different Python storage backends when writing high-throughput RGB video frames.
 
